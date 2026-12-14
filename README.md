@@ -33,6 +33,10 @@ The thumbnail geometry uses fixed output pixel coordinates and assumes a specifi
 
 Original mod by the repository owner (original in-code author alias retained). AI-assisted cleanup renamed the source file, parameterized dependency paths, added cleanup in a finally block and prepared this documentation. The original texture matching and rendering algorithm are retained.
 
-## Rights
+## License
 
-No open-source license is granted by this snapshot. Third-party names and dependencies belong to their respective owners; this project is not affiliated with the game developer.
+This project is licensed under the MIT License.
+
+See the LICENSE file for details.
+
+Third-party dependencies remain subject to their respective licenses. This project is not affiliated with the original game developer.
